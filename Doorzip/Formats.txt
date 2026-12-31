@@ -1,7 +1,0 @@
-what formats do
-warning
-they all do the same thing
-.dzi
-.zd
-.dzz
-.doorz
